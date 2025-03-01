@@ -1,4 +1,4 @@
-# ** Functional Requirements:**
+# Functional Requirements:
 ## i) Notifications:
 * Send mobile notifications for:
 New messages from the association.
@@ -10,7 +10,7 @@ accessed by users.
 notifications.
 ## iii) Platform Compatibility:
 * Available on android and iOS devices.
-# **Non-Functional Requirements:**
+# Non-Functional Requirements:
 ## i) Performance:
 * The system shall handle concurrent access by up to 5000 users
 without performance degradation.
