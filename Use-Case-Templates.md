@@ -1,37 +1,47 @@
-Use Case Name: Log-In
+# Use Case Name: Log-In
 * Brief Description: Allows users to authenticate and access the application.
 * Actor: Subscriber, Admin, DB Association.
 * Pre-conditions: User must be registered and on the login page, entering
 username and password.
-* Basic Flow:
-i) User initiates this use case by entering the login page.
-ii) User enters credentials (username and password).
-iii) The system verifies credentials.
-iv) Users are granted access to the application.
-* Alternate Flows: log-In by phone number.
-* Exception Flows: Invalid credentials; system prompts users to retry.
-* Post Condition: User successfully logged in.
-* Use Case Name: Register
+ ## Basic Flow:
+ i) User initiates this use case by entering the login page.
+ ii) User enters credentials (username and password).
+ iii) The system verifies credentials.
+ iv) Users are granted access to the application.
+ ## Alternate Flows:
+ log-In by phone number.
+ ## Exception Flows: 
+ Invalid credentials; system prompts users to retry.
+ ## Post Condition: 
+User successfully logged in.
+ # Use Case Name: Register
 * Brief Description: Allows a new user to create an account.
 * Actor: Subscriber, Admin, DB Association.
 * Pre-conditions: User is not already registered.
-* Basic Flow:
+ ## Basic Flow:
 i) User provides registration details.
 ii) The system validates and stores user data.
 iii) User receives confirmation of successful registration.
-* Alternate Flows: Email already in use; system prompts for a different email.
-* Exception Flows: Invalid input; system requests corrections.
-* Post Condition: User is successfully registered.
-* Use Case Name: View Received Notifications.
+ ## Alternate Flows: 
+Email already in use; system prompts for a different email.
+ ## Exception Flows: 
+Invalid input; system requests corrections.
+ ## Post Condition:
+ User is successfully registered.
+
+ # Use Case Name: View Received Notifications.
 * Brief Description: Allows users to check notifications.
 * Actor: Subscriber.
 * Pre-conditions: User is logged in and on the home page, where a menu is
 active with "Notifications".
-* Basic Flow:
+ ## Basic Flow:
 i) User initiates this use case by selecting "Notifications".
 ii) System displays received notifications.
-* Alternate Flows: No new notifications; system displays an empty list.
-* Exception Flows: System failure prevents notifications from loading.
+
+ ## Alternate Flows: 
+No new notifications; system displays an empty list.
+##  Exception Flows: 
+System failure prevents notifications from loading.
 * Post Condition: User views received notifications.
 * Use Case Name: Search.
 * Brief Description: Enables users to search for notifications or events.
