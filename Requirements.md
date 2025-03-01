@@ -1,5 +1,5 @@
 # *** Functional Requirements:**
-i) ## Notifications:
+## i) Notifications:
 * Send mobile notifications for:
 New messages from the association.
 Updates on events or donations.
