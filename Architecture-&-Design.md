@@ -28,7 +28,13 @@ The Database Layer is responsible for persisting and retrieving data using Fireb
 *    **Events**: Stores event details (title, description, location, start time, end time, creator).
 *    **Notifications**: Stores notifications (user ID, type, title, body, data, read status).
 
-## Design
+## DataBase Design
 
 ![Design DB](https://github.com/user-attachments/assets/1e4e047e-d094-4d0f-ba81-095da64dbfd0)
+## Database: Firebase Cloud Firestore (NoSQL Document Database)
+The database is implemented using Firebase Cloud Firestore, a NoSQL document-based database service. Data is organized into collections, and each item within a collection is a document.
+### Collections:
+### * Users Collection:
+
+
 
