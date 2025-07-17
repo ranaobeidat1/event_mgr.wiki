@@ -40,9 +40,9 @@
 * **הוספת חוג חדש:**
     1.  עברו ללשונית "חוגים".
 
-<img width="408" height="834" alt="Screenshot 2025-07-17 184314" src="https://github.com/user-attachments/assets/5d2274df-3c37-44da-9188-7b520893bd88" />
+     <img width="408" height="834" alt="Screenshot 2025-07-17 184314" src="https://github.com/user-attachments/assets/5d2274df-3c37-44da-9188-7b520893bd88" />
 
-    2.  לחצו על כפתור ה-+ בפינה הימנית העליונה.
+ 2.  לחצו על כפתור ה-+ בפינה הימנית העליונה.
 
 <img width="413" height="839" alt="Screenshot 2025-07-17 184246" src="https://github.com/user-attachments/assets/630dd6b3-9c58-4aac-9418-c5aab2129379" />
 
