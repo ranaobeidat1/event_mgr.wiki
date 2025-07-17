@@ -47,8 +47,17 @@
 <img width="413" height="839" alt="Screenshot 2025-07-17 184246" src="https://github.com/user-attachments/assets/630dd6b3-9c58-4aac-9418-c5aab2129379" />
 
     3.  מלאו את המידע הנדרש: שם החוג, תיאור, מיקום, לוח זמנים, מספר משתתפים מקסימלי, ותשלום (אופציונלי).
+
+<img width="404" height="846" alt="Screenshot 2025-07-17 184752" src="https://github.com/user-attachments/assets/32bb7d3d-5dde-42c6-8a50-507e7244a211" />
+
     4.  הוסיפו תמונות לחוג באמצעות כפתור "הוסף תמונות".
+
+<img width="404" height="846" alt="Screenshot 2025-07-17 12" src="https://github.com/user-attachments/assets/b4c3f995-3771-42f5-bbe2-b76d62ee44bb" />
+
     5.  לחצו על "הוסף חוג" כדי לשמור.
+
+<img width="404" height="846" alt="Screenshot 20184752" src="https://github.com/user-attachments/assets/bc2a0445-44c3-4fcd-999d-f5b635f253c0" />
+
 * **עריכת חוג קיים:**
     1.  עברו ללשונית "חוגים" ובחרו את החוג הרצוי.
     2.  לחצו על כפתור "ערוך חוג".
