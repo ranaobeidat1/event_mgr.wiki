@@ -46,8 +46,9 @@
 * **עריכת חוג קיים:**
     1.  עברו ללשונית "חוגים" ובחרו את החוג הרצוי.
     2.  לחצו על כפתור "ערוך חוג".
+<img width="403" height="846" alt="Screenshot 2007-17 185932" src="https://github.com/user-attachments/assets/2586920b-f3cd-4086-b212-d665a3891a87" />
+
     3.  שנו את המידע ולחצו על "עדכן חוג" לשמירת השינויים.
-<img width="403" height="846" alt="Screenshot 2007-17 185932" src="https://github.com/user-attachments/assets/d0f5dc9a-1ec6-4b92-8a50-9e1d8b13f1c9" />
 
 * **צפייה בנרשמים לחוג:**
     1.  בחרו חוג מרשימת החוגים.
