@@ -59,9 +59,16 @@
 <img width="404" height="846" alt="Screenshot 20184752" src="https://github.com/user-attachments/assets/bc2a0445-44c3-4fcd-999d-f5b635f253c0" />
 
 * **עריכת חוג קיים:**
-    1.  עברו ללשונית "חוגים" ובחרו את החוג הרצוי.
-    2.  לחצו על כפתור "ערוך חוג".
-    3.  שנו את המידע ולחצו על "עדכן חוג" לשמירת השינויים.
+1.  עברו ללשונית "חוגים" ובחרו את החוג הרצוי.
+<img width="407" height="763" alt="Screenshot 2025-07-17 185736" src="https://github.com/user-attachments/assets/b1f4194a-54cd-4a1a-9c98-8bb49091f64b" />
+
+2.  לחצו על כפתור "ערוך חוג".
+
+<img width="403" height="846" alt="Screenshot 2007-17 185932" src="https://github.com/user-attachments/assets/12e4916f-322a-4bb3-b114-c26600c68b6d" />
+
+3.  שנו את המידע ולחצו על "עדכן חוג" לשמירת השינויים.
+
+<img width="405" height="842" alt="Screenshot 2025-07-17 190108" src="https://github.com/user-attachments/assets/12f2d884-d69d-4bb9-944e-6a10670ed93d" />
 
 * **צפייה בנרשמים לחוג:**
     1.  בחרו חוג מרשימת החוגים.
