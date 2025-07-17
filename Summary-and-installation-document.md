@@ -71,11 +71,24 @@
 <img width="405" height="842" alt="Screenshot 2025-07-17 190108" src="https://github.com/user-attachments/assets/12f2d884-d69d-4bb9-944e-6a10670ed93d" />
 
 * **צפייה בנרשמים לחוג:**
-    1.  בחרו חוג מרשימת החוגים.
-    2.  לחצו על "צפה ברשימת הנרשמים". ניתן למחוק רישומים פרטניים.
+1.  בחרו חוג מרשימת החוגים.
+
+<img width="407" height="763" alt="Screenshot 2025-07-17 185736" src="https://github.com/user-attachments/assets/911ac63c-013b-4171-9694-146181a7c2d1" />
+
+ 2.  לחצו על "צפה ברשימת הנרשמים". ניתן למחוק רישומים פרטניים.
+
+<img width="409" height="816" alt="Screenshot 2025-07-17 190227" src="https://github.com/user-attachments/assets/da958c06-a689-4d27-8749-8f49d02c3d8e" />
+
+<img width="391" height="747" alt="Screenshot 2025-07-17 190528" src="https://github.com/user-attachments/assets/86f45396-b000-47a8-8263-e5a44cb0bdba" />
+
 * **מחיקת חוג:**
-    1.  בחרו את החוג שברצונכם למחוק.
-    2.  לחצו על "מחק חוג" ואשרו את המחיקה. (אזהרה: הפעולה סופית).
+1.  בחרו את החוג שברצונכם למחוק.
+
+<img width="407" height="763" alt="Screenshot 2025-07-17 185736" src="https://github.com/user-attachments/assets/a3d30eb6-e1ce-4537-a14d-a3f828ececee" />
+
+2.  לחצו על "מחק חוג" ואשרו את המחיקה. (אזהרה: הפעולה סופית).
+
+<img width="407" height="835" alt="Screenshot 2025-07-17 191054" src="https://github.com/user-attachments/assets/41e6a81b-02bb-4d6a-8ccc-90671ab4857a" />
 
 #### 2. ניהול עדכונים והתראות
 
