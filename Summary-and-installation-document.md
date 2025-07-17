@@ -93,30 +93,62 @@
 #### 2. ניהול עדכונים והתראות
 
 * **יצירת התראה:**
-    1.  עברו ללשונית "עדכונים" ולחצו על +.
-    2.  הזינו כותרת ותוכן, בחרו הגדרות התראה וקהל יעד.
-    3.  לחצו על "שלח התראה".
+1.  עברו ללשונית "עדכונים" ולחצו על +.
+
+<img width="403" height="764" alt="Screenshot 2025-07-17 192639" src="https://github.com/user-attachments/assets/0af26e70-3428-448c-91d3-5b3699cccc3d" />
+
+2.  הזינו כותרת ותוכן, בחרו הגדרות התראה וקהל יעד.
+
+<img width="401" height="839" alt="Screenshot 2025-07-17 192855" src="https://github.com/user-attachments/assets/2c62f94e-9908-4d63-a033-3c984c3eeeaf" />
+
+3.  לחצו על "שלח התראה".
+
 * **עריכה ומחיקה:**
-    1.  בלשונית העדכונים, לחצו על כפתור "עריכה" או "מחק" בהתראה הרצויה.
+ 1.  בלשונית העדכונים, לחצו על כפתור "עריכה" או "מחק" בהתראה הרצויה.
+
+<img width="407" height="840" alt="Screenshot 2025-07-17 193116" src="https://github.com/user-attachments/assets/8bb3821c-b3d0-4871-b941-8d72270e7b6e" />
 
 #### 3. ניהול פוסטים בגלריה
 
 * **יצירת פוסט:**
-    1.  עברו ללשונית "גלריה" ולחצו על +.
-    2.  הוסיפו כותרת, תוכן ו/או תמונות.
-    3.  לחצו על "פרסם פוסט".
+ 1.  עברו ללשונית "גלריה" ולחצו על +.
+
+<img width="407" height="836" alt="Screenshot 2025-07-17 193349" src="https://github.com/user-attachments/assets/86075013-72d9-4d04-834b-e938ce4f269b" />
+
+2.  הוסיפו כותרת, תוכן ו/או תמונות.
+
+<img width="394" height="671" alt="Screenshot 2025-07-17 193519" src="https://github.com/user-attachments/assets/d411bd43-c1a2-4b88-89df-a63145870149" />
+
+3.  לחצו על "פרסם פוסט".
+
+<img width="394" height="671" alt="Screenshot 2025-07-17 19351779" src="https://github.com/user-attachments/assets/d9ec1bce-6fec-4bc6-b7f4-4d6fb0577521" />
+
 * **עריכה ומחיקה:**
-    1.  בחרו פוסט מהגלריה ולחצו "ערוך" או "מחק".
+ 1.  בחרו פוסט מהגלריה ולחצו "ערוך" או "מחק".
+
+<img width="407" height="837" alt="Screenshot 2025-07-17 193726" src="https://github.com/user-attachments/assets/cce198e2-c87f-471c-b0fb-135387ee63a5" />
 
 #### 4. ניהול משתמשים
 
 * **גישה:** לחצו על אייקון הפרופיל ובחרו "ניהול משתמשים".
+
+<img width="412" height="837" alt="Screenshot 2025-07-17 193830" src="https://github.com/user-attachments/assets/0ce5de67-87e9-49bd-b6c3-714cd32d7eee" />
+<img width="405" height="833" alt="Screenshot 2025-07-17 193947" src="https://github.com/user-attachments/assets/5e72cdee-6126-4492-ad3b-164a4e73c1f5" />
+
 * **ניהול תפקידים:** ברשימת המשתמשים, לחצו "הפוך למנהל" או "הסר הרשאות מנהל".
+
+<img width="391" height="651" alt="Screenshot 2025-07-17 193938" src="https://github.com/user-attachments/assets/7a90d959-14f3-499a-a823-fc455e4ae128" />
+
+
+
 * **צפייה בכלל הרישומים:** מתפריט הפרופיל, בחרו "רשימת נרשמים".
 
 #### 5. לוח נתונים סטטיסטיים
 
 * **גישה:** מתפריט הפרופיל, בחרו "נתונים סטטיסטיים" לצפייה בניתוחים מקיפים.
+
+<img width="406" height="840" alt="Screenshot 2025-07-17 194148" src="https://github.com/user-attachments/assets/364f9fc6-41fb-42ae-bfb7-7ecbe6729e9e" />
+<img width="404" height="837" alt="Screenshot 2025-07-17 194259" src="https://github.com/user-attachments/assets/25feddbe-e902-4cf0-a6a3-7bc78eb345dd" />
 
 #### 6. ניהול עיגולי חוגים בדף הבית
 
