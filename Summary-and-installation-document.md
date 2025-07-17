@@ -166,16 +166,32 @@
 #### 1. תהליך הרשמה
 
 1.  הורידו את האפליקציה ובחרו "להירשם".
+
+<img width="400" height="839" alt="Screenshot 2025-07-17 194528" src="https://github.com/user-attachments/assets/596f721e-3f3b-4193-b649-0757c6f0e36b" />
+
 2.  מלאו פרטים אישיים ולחצו "להירשם".
+
+<img width="402" height="863" alt="Screenshot 2025-07-17 194701" src="https://github.com/user-attachments/assets/27f0b2f9-d5ca-4eac-af1f-13f833cb65ef" />
 
 #### 2. הרשמה לחוג
 
-1.  עברו ללשונית "חוגים", בחרו חוג ולחצו "השארת פרטים".
+1.  עברו ללשונית "חוגים", בחרו חוג ולחצו "השארת פרטי
+
+<img width="407" height="845" alt="Screenshot 2025-07-17 194814" src="https://github.com/user-attachments/assets/fa83d784-3661-4590-94ff-3e6b174556d4" />
+ם".
+<img width="407" height="763" alt="Screenshot 2025-07-17 185736" src="https://github.com/user-attachments/assets/5531e1ec-6f71-45a9-9f38-b36df7b81dee" />
+
+
 2.  מלאו את טופס הקשר ולחצו "שלח פרטים".
+
+<img width="394" height="671" alt="Screenshot 2025-07-17 19351779" src="https://github.com/user-attachments/assets/957ce7b1-44ad-46cb-8892-29b036813bf8" />
+
 
 #### 3. ביטול הרשמה לחוג
 
 1.  עברו לחוג שאליו אתם רשומים, לחצו "מחק את הפרטים" ואשרו.
+
+<img width="406" height="788" alt="Screenshot 2025-07-17 195156" src="https://github.com/user-attachments/assets/9ac8ab2e-554f-46cc-abda-c7807d4d0bac" />
 
 #### 4. שימוש במצב אורח
 
