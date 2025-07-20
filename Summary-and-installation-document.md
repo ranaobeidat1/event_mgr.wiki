@@ -23,6 +23,9 @@
 **למשתמשים:**
 * **שם בחנות האפליקציות:** עמותת סחלב
 * **Android:** חפשו "עמותת סחלב" בחנות Google Play.
+
+https://play.google.com/store/apps/details?id=com.sahlab.app
+
     * **שם חבילה (Package Name):** `com.sahlab.app`
 
 
